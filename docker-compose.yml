@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  api:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - ./data:/app/data
+      - ./index:/app/index
+      - ./meta:/app/meta
+  trainer:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./index:/app/index
+      - ./meta:/app/meta
+    command: ["python", "trainer.py"]
