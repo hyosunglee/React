@@ -1,0 +1,7 @@
+pdfminer.six
+sentence-transformers
+faiss-cpu
+Flask
+gunicorn
+numpy
+beautifulsoup4
