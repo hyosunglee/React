@@ -89,3 +89,6 @@ data/logs/app.log
 
 # FAISS index
 index/faiss.index
+
+# Session files
+sessions/
